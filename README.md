@@ -1,18 +1,32 @@
-## Getting Started
+Java Practice 
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+This repository contains my Java learning journey and practice programs.
 
-## Folder Structure
+I'm currently learning Java and strengthening my programming fundamentals through hands-on coding.
 
-The workspace contains two folders by default, where:
+Topics Covered
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+- Java Basics
+- Classes and Objects
+- Constructors
+- Inheritance
+- Abstract Classes and Interfaces
+- Collections Framework
+- Exception Handling
+- Multithreading
+- Java Packages
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+Repository Structure
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+src/
+├── collegePackages/
+└── OPPS/
 
-## Dependency Management
+Goals
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+- Strengthen Java fundamentals
+- Improve problem-solving skills
+- Practice Object-Oriented Programming
+- Build a strong foundation for Data Structures and Algorithms
+
+More programs and concepts will be added as I continue learning.
